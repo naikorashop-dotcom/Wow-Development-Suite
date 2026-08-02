@@ -1,0 +1,39 @@
+# Build output
+bin/
+obj/
+publish/
+artifacts/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs, crash dumps and local application state
+Logs/
+*.log
+*.dmp
+*.stackdump
+
+# Local settings, profiles and secrets
+config.json
+settings.json
+appsettings.Local.json
+appsettings.*.local.json
+*.secrets.json
+*.key
+*.pem
+*.pfx
+*.p12
+*-key.bin
+profiles/
+backups/
+recovery/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
