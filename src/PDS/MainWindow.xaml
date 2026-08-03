@@ -1358,11 +1358,11 @@
                  FontSize="10"
                  Foreground="#7D91A8"
                  HorizontalAlignment="Right"/>
-      <TextBlock Text="PDS"
+      <TextBlock Text="NAIKORA"
                  FontSize="21"
                  Foreground="{StaticResource Neon}"
                  HorizontalAlignment="Right"/>
-      <TextBlock Text="PDS Creator"
+      <TextBlock Text="Krystal Admin"
                  FontSize="10"
                  Foreground="{StaticResource Gold}"
                  HorizontalAlignment="Right"/>
@@ -4706,7 +4706,7 @@
     </Grid>
    </Grid>
 
-   <Border x:Name="AppFooter" Grid.Row="3" MinHeight="32" Background="#090F1A" BorderBrush="#24324A" BorderThickness="0,1,0,0"><Grid Margin="12,0"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions><TextBlock Text="PDS v6.7.9" FontSize="11" VerticalAlignment="Center"/><StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Center"><TextBlock Text="Entwickelt von " FontSize="11" VerticalAlignment="Center"/><TextBlock Text="PDS" Foreground="{StaticResource Neon}" FontWeight="Bold" FontSize="11" VerticalAlignment="Center"/><TextBlock Text="   |   Building the future of Azeroth" Foreground="{StaticResource Muted}" FontSize="11" VerticalAlignment="Center"/></StackPanel><StackPanel Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right"><TextBlock x:Name="FooterPathText" Text="Kein Projekt ausgewählt" Foreground="{StaticResource Muted}" FontSize="11" VerticalAlignment="Center"/><TextBlock x:Name="FooterStatusText" Text="  ● Bereit" Foreground="{StaticResource Neon}" FontSize="11" VerticalAlignment="Center" Margin="18,0,0,0"/></StackPanel></Grid></Border>
+   <Border x:Name="AppFooter" Grid.Row="3" MinHeight="32" Background="#090F1A" BorderBrush="#24324A" BorderThickness="0,1,0,0"><Grid Margin="12,0"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions><TextBlock Text="PDS v6.7.9" FontSize="11" VerticalAlignment="Center"/><StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Center"><TextBlock Text="Développé par " FontSize="11" VerticalAlignment="Center"/><TextBlock Text="PDS" Foreground="{StaticResource Krystal}" FontWeight="Bold" FontSize="11" VerticalAlignment="Center"/><TextBlock Text="   |   Building the future of Azeroth" Foreground="{StaticResource Muted}" FontSize="11" VerticalAlignment="Center"/></StackPanel><StackPanel Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right"><TextBlock x:Name="FooterPathText" Text="Kein Projekt ausgewählt" Foreground="{StaticResource Muted}" FontSize="11" VerticalAlignment="Center"/><TextBlock x:Name="FooterStatusText" Text="  ● Bereit" Foreground="{StaticResource Neon}" FontSize="11" VerticalAlignment="Center" Margin="18,0,0,0"/></StackPanel></Grid></Border>
 
    <!-- Global command palette -->
    <Grid x:Name="CommandPaletteOverlay"
